@@ -513,13 +513,13 @@ footer .wrap { color: #9fb0c8; border-top: 0; }
         <article class="project">
           <div class="project-head">
             <h3>이차전지 Daily News 자동 배포 AI 에이전트 · Copilot Studio</h3>
-            <span class="period">2026.12 · 사내 샌드박스 Track 1 · 현업 담당자와 공동 구현</span>
+            <span class="period">2026.12 · 사내 샌드박스 Track 1 · 직접 구현</span>
           </div>
           <dl class="facts">
             <dt>문제</dt><dd>이차전지 부서는 매일 국내외 여러 사이트를 돌며 뉴스를 찾아 읽고, 중요한 기사를 골라 정리해 공유해야 했습니다.</dd>
             <dt>흐름</dt><dd><b>매일 아침 7시 50분</b> 에이전트가 자동 실행 → 담당자가 지정한 <b>국내외 28개 이상 사이트</b> 방문 → 월요일은 최근 72시간, 화~금요일은 최근 24시간 뉴스를 키워드로 수집 → AI가 기사마다 <b>80자 이내로 요약</b> → 평가 기준으로 중요도 부여 → 분류별(Material / EV) 상위 7건 이하 선정 → HTML 본문(제목 + 요약) 구성 → <b>메일로 배포</b></dd>
             <dt>결과</dt><dd class="result">사람이 아침마다 하던 수집·선별·요약을 에이전트가 맡아, 부서원은 출근하면 중요도 순으로 정리된 뉴스 메일을 바로 받아 봅니다.</dd>
-            <dt>방식</dt><dd>회사가 관리하는 샌드박스(Track 1)의 Copilot Studio로, 현업 담당자가 직접 운영할 수 있도록 함께 설계·구현했습니다.</dd>
+            <dt>방식</dt><dd>회사가 관리하는 샌드박스(Track 1)의 Copilot Studio로 에이전트 전체를 직접 설계·구현했습니다. 수집 사이트, 키워드, 중요도 평가 기준은 <b>에이전트 지침(Instructions)</b>으로 분리해, 현업 담당자가 코드 없이 지침만 고쳐 운영하도록 넘겼습니다.</dd>
           </dl>
           <ul class="chips" aria-label="사용 기술"><li>Copilot Studio</li><li>AI 에이전트</li><li>생성형 AI 요약</li><li>사내 샌드박스</li><li>메일 자동화</li></ul>
         </article>
